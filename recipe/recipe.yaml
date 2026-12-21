@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: 0.1.9
+  version: "0.1.14"
 
 package:
   name: qualibrate-config
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/q/qualibrate-config/qualibrate_config-${{ version }}.tar.gz
-  sha256: c96db4ccbc93b4ece69e031d7aed671b6f514be4254fd055a441a5355208b36d
+  sha256: 2d42ec5675e61c51e94970e99cb37ae55a0304d48cf999f8bf032372339e5ac4
 
 build:
   noarch: python
